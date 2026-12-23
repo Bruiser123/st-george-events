@@ -23,7 +23,7 @@ trap 'rm -f -- "$tmp/fragment.html" "$tmp/events.html"; rmdir -- "$tmp"' EXIT
   cat <<'EOF'
 <style>
 body{margin:0;padding:1rem;color:#362b28;background:#fffcf6;font:1rem/1.55 Georgia,serif}
-h2,h3,a{color:#672d39} li{margin-bottom:.85rem} a:focus-visible{outline:2px solid #672d39}
+h2,h3,a{color:#805a13} li{margin-bottom:.85rem} a:focus-visible{outline:2px solid #805a13}
 </style>
 <body>
 EOF
