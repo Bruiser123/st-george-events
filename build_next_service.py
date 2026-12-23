@@ -164,9 +164,9 @@ def render(services: list[tuple[str, datetime]], checked: datetime) -> str:
 <title>Next scheduled service | St. George Orthodox Church</title>
 <style>
 body{{box-sizing:border-box;margin:0;padding:0.65rem 0.9rem;color:#362b28;background:#fffcf6;font:1rem/1.45 Georgia,serif}}
-h1{{font-size:1.15rem;margin:0 0 .3rem;color:#672d39}}
+h1{{font-size:1.15rem;margin:0 0 .3rem;color:#805a13}}
 p{{margin:.35rem 0 0}}ul{{margin:0;padding:0;list-style:none}}strong{{font-size:1.1rem}}
-a{{color:#672d39}}a:focus-visible{{outline:2px solid #672d39;outline-offset:2px}}[hidden]{{display:none!important}}
+a{{color:#805a13}}a:focus-visible{{outline:2px solid #805a13;outline-offset:2px}}[hidden]{{display:none!important}}
 </style></head>
 <body><main>
 <h1>Next scheduled service</h1>
